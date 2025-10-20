@@ -1,7 +1,7 @@
 <!-- Profile README for NodeGreen -->
 <div align="center">
 
-# 👋 Hi, I'm <span style="color:#58a6ff;">NodeGreen</span> (Andrea Prest)
+# 👋 Hi, I'm <span style="color:#58a6ff;">Andrea</span>
 **Software Engineer  •  iOS Developer  •  AI & Python Enthusiast**  
 *Turning ideas into real, working products — across iOS, AI, and full-stack projects.*
 
